@@ -1,7 +1,7 @@
 # Hi, I'm Efe Altindag 👋
 
 **BSc (Hons) Computer Science Undergraduate (Year 2) @ UWE Bristol (UK)**  
-**Aspiring Business & Data Analyst | Python · SQL · Machine Learning · Applied AI**
+**Aspiring Business & Data Analyst | Python · SQL · Excel Financial Modelling · Machine Learning · Applied AI**
 
 📍 Bristol, United Kingdom &nbsp;|&nbsp; 🌍 International experience across the **UK, Canada (Toronto), and Türkiye**  
 🌐 **Live Interactive Portfolio &amp; Simulators:** **[ealtindag21-cell.github.io](https://ealtindag21-cell.github.io)**  
@@ -22,6 +22,7 @@ Every repository below is an **end-to-end SQL + Python + Machine Learning** anal
 | **[AI SQL Business Analyst](https://github.com/ealtindag21-cell/ai-sql-business-analyst)** | Natural Language → Safe SQL & Automated BI Reports | Plain-English to read-only SQLite + **SQL-injection guardrail** + automated executive Markdown & SVG charts | Python, SQLite, NLP/AI Guardrails |
 | **[10 SQL Business Case Solutions](https://github.com/ealtindag21-cell/sql-business-case-solutions)** | Big Tech & Big 4 SQL Interview Suite | **10/10 verified SQLite cases** (MoM LAG, rolling 7-day avg, Pareto 80/20, cohorts, A/B test lift, velocity burst) | SQL (CTEs & Window Fns), Python |
 | **[Real-Data European Macro & Tech Hub Index](https://github.com/ealtindag21-cell/european-macro-tech-market-analysis)** | **Real World Bank, Eurostat & UNESCO Data (2023–2025)** | **7 EU economies benchmarked** · R&D vs. Unemployment **`r = -0.678`** · Composite 0–100 Tech Hub Score (CH 87.2, DE 71.5, IE 68.6) | Real Public Data, SQL, Python, Econometrics |
+| **[European B2B SaaS Executive KPI & Financial Model (Excel)](https://github.com/ealtindag21-cell/excel-saas-kpi-financial-model)** | Commercial FP&A, Unit Economics & Scenario Modelling | **4-tab dynamic .xlsx** · **Live SUMIFS & INDEX** · **€2.65M Base ARR** · **72.3% Rule of 40** · **7.1x LTV:CAC** | Excel (SUMIFS, INDEX, Sensitivity), Python |
 
 ---
 

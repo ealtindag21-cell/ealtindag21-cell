@@ -4,6 +4,7 @@
 **Aspiring Business & Data Analyst | Python · SQL · Machine Learning · Applied AI**
 
 📍 Bristol, United Kingdom &nbsp;|&nbsp; 🌍 International experience across the **UK, Canada (Toronto), and Türkiye**  
+🌐 **Live Interactive Portfolio &amp; Simulators:** **[ealtindag21-cell.github.io](https://ealtindag21-cell.github.io)**  
 🎯 Seeking **Summer 2027 Internships** in **Business Analytics, Data Analytics, Product Analytics, or Technology Consulting** *(UK, Ireland, Europe & Global Türkiye)*  
 📧 [ealtindag21@gmail.com](mailto:ealtindag21@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com/in/efe-altindag)
 
@@ -19,6 +20,7 @@ Every repository below is an **end-to-end SQL + Python + Machine Learning** anal
 | **[European FinTech Payment Fraud & Risk Engine](https://github.com/ealtindag21-cell/fintech-fraud-credit-risk-engine)** | Card Fraud & False-Decline Optimisation *(Stripe / Adyen style)* | **25,000 transactions (€7.21M)** · **0.902 ROC-AUC** · **79.3% fraud Euro volume blocked** · **~€305k net savings** | Python, SQL, Cost-Sensitive ML |
 | **[Dynamic Pricing & Revenue Optimisation Engine](https://github.com/ealtindag21-cell/dynamic-pricing-revenue-optimizer)** | Price Elasticity & Margin Lift *(Booking / Ryanair / Amazon style)* | **15,000 European slots (€46.5M rev)** · **R² = 0.863** · **+4.91% Gross Profit Lift** (+€1.27M portfolio est.) | Python, SQL, Econometric Ridge ML |
 | **[AI SQL Business Analyst](https://github.com/ealtindag21-cell/ai-sql-business-analyst)** | Natural Language → Safe SQL & Automated BI Reports | Plain-English to read-only SQLite + **SQL-injection guardrail** + automated executive Markdown & SVG charts | Python, SQLite, NLP/AI Guardrails |
+| **[10 SQL Business Case Solutions](https://github.com/ealtindag21-cell/sql-business-case-solutions)** | Big Tech & Big 4 SQL Interview Suite | **10/10 verified SQLite cases** (MoM LAG, rolling 7-day avg, Pareto 80/20, cohorts, A/B test lift, velocity burst) | SQL (CTEs & Window Fns), Python |
 
 ---
 

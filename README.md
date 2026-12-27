@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Efe Altindag 👋
 
-<!--
-**ealtindag21-cell/ealtindag21-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BSc (Hons) Computer Science Undergraduate (Year 2) @ UWE Bristol (UK)**  
+**Aspiring Business & Data Analyst | Python · SQL · Machine Learning · Applied AI**
 
-Here are some ideas to get you started:
+📍 Bristol, United Kingdom &nbsp;|&nbsp; 🌍 International experience across the **UK, Canada (Toronto), and Türkiye**  
+🎯 Seeking **Summer 2027 Internships** in **Business Analytics, Data Analytics, Product Analytics, or Technology Consulting** *(UK, Ireland, Europe & Global Türkiye)*  
+📧 [ealtindag21@gmail.com](mailto:ealtindag21@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://linkedin.com/in/efe-altindag)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Business Analytics & AI Portfolio
+
+Every repository below is an **end-to-end SQL + Python + Machine Learning** analytics project built around real European commercial problems, complete with verified test-set metrics, SQL pipelines, and executive visualisations:
+
+| Project | Domain & Focus | Verified Key Results | Tech Stack |
+|---|---|---|---|
+| **[European SaaS Churn & Revenue-at-Risk Analytics](https://github.com/ealtindag21-cell/saas-churn-revenue-analytics)** | B2B SaaS Retention & ROI *(Ireland, UK, NL, DE, LU)* | **12,000 accounts** · **0.870 ROC-AUC** · **3.49× top-decile lift** · **369% segmented retention ROI** (€131k ARR saved) | Python, SQL (CTEs & Window Fns), NumPy, ML |
+| **[European FinTech Payment Fraud & Risk Engine](https://github.com/ealtindag21-cell/fintech-fraud-credit-risk-engine)** | Card Fraud & False-Decline Optimisation *(Stripe / Adyen style)* | **25,000 transactions (€7.21M)** · **0.902 ROC-AUC** · **79.3% fraud Euro volume blocked** · **~€305k net savings** | Python, SQL, Cost-Sensitive ML |
+| **[Dynamic Pricing & Revenue Optimisation Engine](https://github.com/ealtindag21-cell/dynamic-pricing-revenue-optimizer)** | Price Elasticity & Margin Lift *(Booking / Ryanair / Amazon style)* | **15,000 European slots (€46.5M rev)** · **R² = 0.863** · **+4.91% Gross Profit Lift** (+€1.27M portfolio est.) | Python, SQL, Econometric Ridge ML |
+| **[AI SQL Business Analyst](https://github.com/ealtindag21-cell/ai-sql-business-analyst)** | Natural Language → Safe SQL & Automated BI Reports | Plain-English to read-only SQLite + **SQL-injection guardrail** + automated executive Markdown & SVG charts | Python, SQLite, NLP/AI Guardrails |
+
+---
+
+## 🛠️ Technical & Analytical Stack
+
+* **Languages & Data:** `Python (NumPy)` · `SQL (SQLite, CTEs, Window Functions)` · `Java` · `C++`
+* **Analytics & ML:** `Predictive Churn & Fraud Modelling` · `Price Elasticity & ROI Sizing` · `ROC-AUC / Threshold Optimisation` · `Executive Data Visualisation`
+* **Tools & Workflow:** `Git & GitHub` · `SQLite` · `Structured Problem Solving` · `Cross-Cultural Team Leadership`
+
+---
+
+## 🏆 Beyond Code
+
+* ⚽ **Competitive Football:** UWE Bristol Football Squad (UK) & established Turkish club career since age 6 (multiple medals).
+* 🎾 **Tennis Coach & Licensed Competitor:** Coached junior/amateur players in Türkiye; regional tournament placements.
+* 🏃 **National Athletics:** 11th place at the Turkish National Athletics Championships.
+* 🎹 **Classical Piano:** Multi-year formal training with accredited performance certificates.

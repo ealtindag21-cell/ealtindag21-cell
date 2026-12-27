@@ -6,7 +6,7 @@
 📍 Bristol, United Kingdom &nbsp;|&nbsp; 🌍 International experience across the **UK, Canada (Toronto), and Türkiye**  
 🌐 **Live Interactive Portfolio &amp; Simulators:** **[ealtindag21-cell.github.io](https://ealtindag21-cell.github.io)**  
 🎯 Seeking **Summer 2027 Internships** in **Business Analytics, Data Analytics, Product Analytics, or Technology Consulting** *(UK, Ireland, Europe & Global Türkiye)*  
-📧 [ealtindag21@gmail.com](mailto:ealtindag21@gmail.com)
+📧 [ealtindag21@gmail.com](mailto:ealtindag21@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/efe-altindag21/)
 
 ---
 

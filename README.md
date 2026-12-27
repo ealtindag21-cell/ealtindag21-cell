@@ -21,6 +21,7 @@ Every repository below is an **end-to-end SQL + Python + Machine Learning** anal
 | **[Dynamic Pricing & Revenue Optimisation Engine](https://github.com/ealtindag21-cell/dynamic-pricing-revenue-optimizer)** | Price Elasticity & Margin Lift *(Booking / Ryanair / Amazon style)* | **15,000 European slots (€46.5M rev)** · **R² = 0.863** · **+4.91% Gross Profit Lift** (+€1.27M portfolio est.) | Python, SQL, Econometric Ridge ML |
 | **[AI SQL Business Analyst](https://github.com/ealtindag21-cell/ai-sql-business-analyst)** | Natural Language → Safe SQL & Automated BI Reports | Plain-English to read-only SQLite + **SQL-injection guardrail** + automated executive Markdown & SVG charts | Python, SQLite, NLP/AI Guardrails |
 | **[10 SQL Business Case Solutions](https://github.com/ealtindag21-cell/sql-business-case-solutions)** | Big Tech & Big 4 SQL Interview Suite | **10/10 verified SQLite cases** (MoM LAG, rolling 7-day avg, Pareto 80/20, cohorts, A/B test lift, velocity burst) | SQL (CTEs & Window Fns), Python |
+| **[Real-Data European Macro & Tech Hub Index](https://github.com/ealtindag21-cell/european-macro-tech-market-analysis)** | **Real World Bank, Eurostat & UNESCO Data (2023–2025)** | **7 EU economies benchmarked** · R&D vs. Unemployment **`r = -0.678`** · Composite 0–100 Tech Hub Score (CH 87.2, DE 71.5, IE 68.6) | Real Public Data, SQL, Python, Econometrics |
 
 ---
 

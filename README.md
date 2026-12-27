@@ -24,6 +24,13 @@ Every repository below is an **end-to-end SQL + Python + Machine Learning** anal
 
 ---
 
+## 🏅 Verified Certifications
+
+* **SQL (Advanced)** — HackerRank *(Dec 2026)* · [Verify Certificate ↗](https://www.hackerrank.com/certificates/6ac7d8e00543) (`ID: 6AC7D8E00543`)
+* **Python (Basic)** — HackerRank *(Dec 2026)* · [Verify Certificate ↗](https://www.hackerrank.com/certificates/645a9b64b08c) (`ID: 645A9B64B08C`)
+
+---
+
 ## 🛠️ Technical & Analytical Stack
 
 * **Languages & Data:** `Python (NumPy)` · `SQL (SQLite, CTEs, Window Functions)` · `Java` · `C++`

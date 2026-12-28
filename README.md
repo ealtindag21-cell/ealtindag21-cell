@@ -28,6 +28,7 @@ Every repository below is an **end-to-end SQL + Python + Machine Learning** anal
 
 ## 🏅 Verified Certifications
 
+- **Google Analytics Certification (2026)** — Google Skillshop *(Dec 2026 – Dec 2027 · ID: `205401963`)* — [Verify Credential ↗](https://skillshop.credential.net/90078f83-a641-4fb9-a6ed-56f9a065721a#acc.hDj6UFIw)
 * **SQL (Advanced)** — HackerRank *(Dec 2026)* · [Verify Certificate ↗](https://www.hackerrank.com/certificates/6ac7d8e00543) (`ID: 6AC7D8E00543`)
 * **Python (Basic)** — HackerRank *(Dec 2026)* · [Verify Certificate ↗](https://www.hackerrank.com/certificates/645a9b64b08c) (`ID: 645A9B64B08C`)
 * **Java (Basic)** — HackerRank *(Dec 2026)* · [Verify Certificate ↗](https://www.hackerrank.com/certificates/f349db5bc07e) (`ID: F349DB5BC07E`)
